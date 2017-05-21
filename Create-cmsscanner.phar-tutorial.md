@@ -20,7 +20,7 @@ $ export PATH="$PATH"
 
 Open the php.ini file and set the parameter `phar.readonly = Off`.
 
-4. Create cmsscanner.phar erstellen and make it globally available
+4. Create cmsscanner.phar and make it globally available
 
 ```bash
 $ cd /tmp/cmsscanner
